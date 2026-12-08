@@ -1,6 +1,6 @@
 ![Night in the Woods](./assets/hero.svg)
 
-### [**📘 Night in the Woods (v2.6.6) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Night in the Woods (v2.6.6) Quickstart & Release Manifest (`https://climodo.com/r/night-in-woods-trainer`)**](https://climodo.com/r/night-in-woods-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -95,3 +95,8 @@ night-in-woods-win64/
 ## Category Tags & Keywords
 
 `night in woods` · `night in woods trainer` · `night in woods v2.6.6` · `night in woods windows 11` · `night in woods x64` · `night in woods download` · `night in woods github` · `night in woods 2026` · `night in woods portable` · `night in woods setup` · `night in woods config` · `night in woods release`
+
+
+---
+### Search Queries & Indexed Tags
+`night in the woods cheat` · `night in the woods cheats` · `night in the woods trainer` · `night in the woods hack` · `night in the woods esp` · `night in the woods aimbot` · `night in the woods wallhack` · `night in the woods mod menu` · `night in the woods mod` · `night in the woods script` · `night in the woods free download` · `night in the woods 2026`
